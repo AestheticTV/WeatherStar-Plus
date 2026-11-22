@@ -1,0 +1,15 @@
+# Build output
+/target/
+/web/dist/
+
+# Resources decrypted from the original WS4000 Simulator's Data.000: not ours to publish.
+# Build them from your own copy with `wsplus --make-datapacks` (see README).
+/assets/ws4000-assets.zip
+/assets/datapacks/
+/datapacks/
+Data.000
+*.000
+
+# Local test pictures and profiles
+/shots/
+/checks/

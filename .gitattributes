@@ -1,0 +1,22 @@
+# Git LFS: the third-party artwork, fonts and voice clips under assets/ (about 800 MB) are stored
+# with Git LFS; code, text and licences stay in normal git. Install Git LFS before cloning.
+assets/pack-src/**/*.png   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.apng  filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.webp  filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.svg   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.wav   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.mp3   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.flac  filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.ttf   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.otf   filter=lfs diff=lfs merge=lfs -text
+assets/pack-src/**/*.woff  filter=lfs diff=lfs merge=lfs -text
+assets/font-originals/**   filter=lfs diff=lfs merge=lfs -text
+
+# Built into the program itself (include_bytes!), so they stay in normal git and the code builds
+# even from a copy downloaded without LFS: the Star3000 fonts and the icon (both small).
+assets/pack-src/3000/**    !filter !diff !merge
+assets/icon/**             -text
+
+# Windows scripts keep Windows line endings.
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
