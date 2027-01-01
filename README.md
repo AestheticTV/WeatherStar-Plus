@@ -1,5 +1,7 @@
 # WeatherSTAR Plus
 
+[![maintained by Neo-Desktop](https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg)](https://github.com/Neo-Desktop)
+
 An updated version of the WS4000+ Simulator that works with today's weather feeds: the National
 Weather Service (api.weather.gov), the NWS radar mosaic, GOES satellite pictures (NASA GIBS and
 NOAA nowCOAST) and FAA airport delays. Written in Rust with egui; runs as a Windows desktop
